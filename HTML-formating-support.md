@@ -6,7 +6,7 @@ In formatierten Texten werden die folgenden Tags unterstützt:
 * `<b></b>`
 * `<i></i>`
 * `<u></u>`
-* bullet
+* `<li></li>`
 
 Allgemein:
 * Tags müssen immer in genau der Reihenfolge geschlossen werden, in der sie geöffnet wurden.
