@@ -1,5 +1,5 @@
 In formatierten Texten werden die folgenden Tags unterstützt:
-* <img scr="blobId">
+* `<img scr="blobId">`
 * IMG
 * FONT SIZE
 * BR
