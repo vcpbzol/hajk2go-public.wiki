@@ -7,6 +7,7 @@ In formatierten Texten werden die folgenden Tags unterstützt:
 * `<i></i>`
 * `<u></u>`
 * `<li></li>`
+* `<a href="link"></a>
 
 Allgemein:
 * Tags müssen immer in genau der Reihenfolge geschlossen werden, in der sie geöffnet wurden.
